@@ -21,9 +21,9 @@ pipeline {
     stage('Dockerize & Run') {
         steps {
         	script {
-                    	sh 'docker build -t mekalasai .'
-                    	sh 'docker rm -f mekalasai || true'
-                        sh 'docker run -d --name mekalasai-container -p 8080:5000 mekalasai'
+                    	sh 'docker build -t mekala-image .'
+                    	sh 'docker rm -f mekala-image || true'
+                        sh 'docker run -d --name mekalasai-container -p 8080:5000 mekala-image'
    			 }
 		}
     	}
