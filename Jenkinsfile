@@ -23,7 +23,7 @@ pipeline {
         	script {
                     	sh 'docker build -t mekalasai .'
                     	sh 'docker rm -f mekalasai || true'
-                        sh 'docker run -d --name mekalasai-container -p 8080:80 mekalasai'
+                        sh 'docker run -d --name mekalasai-container -p 8080:5000 mekalasai'
    			 }
 		}
     	}
