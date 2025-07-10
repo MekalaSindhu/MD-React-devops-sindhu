@@ -23,7 +23,7 @@ pipeline {
         	script {
                     	sh 'docker build -t mekala-image .'
                     	sh 'docker rm -f mekalasai-container || true'
-                        sh 'docker run -d --name mekalasai-container -p 4000:5000 mekala-image'
+                        sh 'docker run -d --name mekalasai-container -p 4001:5000 mekala-image'
    			 }
 		}
     	}
