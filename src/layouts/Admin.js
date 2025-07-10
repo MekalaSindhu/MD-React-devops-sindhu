@@ -96,7 +96,7 @@ export default function Admin({ ...rest }) {
     <div className={classes.wrapper}>
       <Sidebar
         routes={routes}
-        logoText={"SindhuSai"}
+        logoText={"Sindhu30"}
         logo={logo}
         image={image}
         handleDrawerToggle={handleDrawerToggle}
