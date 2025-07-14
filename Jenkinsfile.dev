@@ -14,7 +14,16 @@ pipeline {
             }
         }
     }
-
+    stage('Dockerize & Run') {
+            steps {
+                script {
+                    sh 'docker build -f Dockerfile.dev -t mekala-image .'
+                    sh 'docker rm -f mekalasai-container || true'
+                    sh 'docker run -d --name mekalasai-container -p 4003:80 mekala-image'
+                }
+            }
+        }
+    }
     post {
         always {
             cleanWs()
